@@ -9,7 +9,7 @@ Geospatial researcher working with GIS, SAR and optical remote sensing, UAV phot
 
 ### Previous work
 - **UAV photogrammetric canopy height modelling and carbon stock estimation** (MSc, Central University of Punjab). RTK vs non-RTK DEM accuracy, point-cloud tree segmentation and density-dependent CHM accuracy.
-- **Landslide susceptibility mapping**, Devikulam, Western Ghats (Frequency Ratio model, AUC 0.87).
+- **Landslide susceptibility mapping**, Devikulam, Western Ghats (frequency ratio model, 9 factors, AUC 0.86).
 
 ### Projects
 - [Flood Susceptibility Tool](https://github.com/shannazeer2355/Flood-Susceptibility-Demo-Tool): Python GIS pipeline for multi-criteria flood susceptibility mapping · [Live app](https://floodsusceptibility-by-shan.streamlit.app)
